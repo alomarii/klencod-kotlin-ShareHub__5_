@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- الهاتف الأيسر -->
+    <path android:pathData="M28,40 h10 a4,4 0 0 1 4,4 v22 a4,4 0 0 1 -4,4 h-10 a4,4 0 0 1 -4,-4 v-22 a4,4 0 0 1 4,-4 z"
+        android:strokeColor="#FFFFFF" android:strokeWidth="3.5" android:strokeLineJoin="round" />
+    <!-- الهاتف الأيمن -->
+    <path android:pathData="M70,40 h10 a4,4 0 0 1 4,4 v22 a4,4 0 0 1 -4,4 h-10 a4,4 0 0 1 -4,-4 v-22 a4,4 0 0 1 4,-4 z"
+        android:strokeColor="#FFFFFF" android:strokeWidth="3.5" android:strokeLineJoin="round" />
+    <!-- سهما التبادل -->
+    <path android:pathData="M47,50 H61 M57,46 L61,50 L57,54"
+        android:strokeColor="#FFFFFF" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M61,60 H47 M51,56 L47,60 L51,64"
+        android:strokeColor="#FFFFFF" android:strokeWidth="2.8" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <!-- زر الهاتفين -->
+    <path android:pathData="M30,65 H36 M72,65 H78"
+        android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" />
+</vector>
